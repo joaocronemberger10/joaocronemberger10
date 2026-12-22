@@ -6,7 +6,7 @@
 
 Crio sites animados, CRMs sob medida e automações com agentes de IA.
 
-[StudioUIX](https://studiouix.com) · [Site pessoal](https://joaocronemberger.app) · [Instagram](https://instagram.com/joao_cronemberger) · [contato@studiouix.com](mailto:contato@studiouix.com)
+[StudioUIX](https://studiouix.com) · [Site pessoal](https://joaocronemberger.app) · [Instagram @joao_cronemberger](https://instagram.com/joao_cronemberger) · [Instagram @studiouix_](https://instagram.com/studiouix_) · [contato@studiouix.com](mailto:contato@studiouix.com)
 
 </div>
 
@@ -51,7 +51,7 @@ Crio sites animados, CRMs sob medida e automações com agentes de IA.
 
 ## Sobre mim
 
-- Pós-graduando em Inteligência Artificial e Machine Learning
+- Pós-graduado em Inteligência Artificial e Machine Learning
 - Engenheiro civil autônomo, baseado no Piauí
 - Disponível para projetos de sites, vídeos de anúncio, CRMs e automações
 
