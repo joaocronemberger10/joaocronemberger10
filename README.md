@@ -45,6 +45,16 @@ Crio sites animados, CRMs sob medida e automações com agentes de IA.
   </tr>
 </table>
 
+## Em movimento
+
+**StudioUIX:** [studiouix.com](https://studiouix.com)
+
+![Rolagem do site StudioUIX, com avatar 3D, portfólio e cena final](assets/studiouix.gif)
+
+**Boom Arena:** [jogar agora](https://joaocronemberger10.github.io/boom-arena/)
+
+![Partida de Boom Arena, da primeira fase ao Dragão de Lava](https://raw.githubusercontent.com/joaocronemberger10/boom-arena/claude/brave-ptolemy-dq2n4v/docs/screenshots/demo.gif)
+
 ## Tecnologias
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-3D-000000?logo=threedotjs&logoColor=white) ![TanStack](https://img.shields.io/badge/TanStack-Start-FF4154) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?logo=tailwindcss&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-backend-3FCF8E?logo=supabase&logoColor=white)
