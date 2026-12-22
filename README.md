@@ -49,11 +49,11 @@ Crio sites animados, CRMs sob medida e automações com agentes de IA.
 
 **StudioUIX:** [studiouix.com](https://studiouix.com)
 
-![Rolagem do site StudioUIX, com avatar 3D, portfólio e cena final](assets/studiouix.gif)
+<p align="center"><img src="assets/studiouix.gif" alt="Rolagem do site StudioUIX, com avatar 3D, portfólio e cena final" width="100%" /></p>
 
 **Boom Arena:** [jogar agora](https://joaocronemberger10.github.io/boom-arena/)
 
-![Partida de Boom Arena, da primeira fase ao Dragão de Lava](https://raw.githubusercontent.com/joaocronemberger10/boom-arena/claude/brave-ptolemy-dq2n4v/docs/screenshots/demo.gif)
+<p align="center"><img src="https://raw.githubusercontent.com/joaocronemberger10/boom-arena/claude/brave-ptolemy-dq2n4v/docs/screenshots/demo.gif" alt="Partida de Boom Arena, da primeira fase ao Dragão de Lava" width="100%" /></p>
 
 ## Tecnologias
 
