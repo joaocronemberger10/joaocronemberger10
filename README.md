@@ -16,6 +16,14 @@ Crio sites animados, CRMs sob medida e automações com agentes de IA.
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://mundodamaria.vercel.app"><img src="https://raw.githubusercontent.com/joaocronemberger10/mundodamaria/main/docs/screenshots/demo.gif" alt="Mundo da Maria" width="100%" /></a>
+      <h3>Mundo da Maria</h3>
+      <p>Jogo 3D de faz de conta para crianças, com criador de personagens e cinco lugares para explorar. Modelos, sons e música feitos só com código, em JavaScript puro e Three.js. Funciona até sem internet.</p>
+      <p><a href="https://mundodamaria.vercel.app">Ver no ar</a> · <a href="https://github.com/joaocronemberger10/mundodamaria">Código</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://studiouix.com"><img src="assets/studiouix.jpg" alt="StudioUIX" /></a>
       <h3>StudioUIX</h3>
